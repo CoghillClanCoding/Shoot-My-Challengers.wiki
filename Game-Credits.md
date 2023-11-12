@@ -49,6 +49,7 @@
 - [ScratchIO](https://opengameart.org/users/scratchio)
 - [Chrisblue](https://opengameart.org/users/chrisblue)
 - [cemkalyoncu](https://opengameart.org/users/cemkalyoncu)
+- [rawdanitsu](https://opengameart.org/users/rawdanitsu)
 
 ### Other Resources
 - [DevTeam.Space](https://devteam.space)
