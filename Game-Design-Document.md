@@ -466,7 +466,7 @@ It’s crucial to explain how the game economy works and what currencies and val
 #### Screen Flow
 
 
- [[https://github.com/CoghillClanCoding/Shoot-My-Challengers-blob/wiki/documentation/image/ScreenFlow.png]]
+ [[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/ScreenFlow.png]]
 
 When the player activates the game, then SMC displays the splash screen. Once the game is loaded, SMC displays the 
 Game Start screen. 
