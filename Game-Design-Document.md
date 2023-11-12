@@ -170,7 +170,7 @@ fade to the Game Start screen. The game end screen will display whether the Hero
 The Game Credits screen will display all accreditation due either by good will or license requirement. If needed, 
 the credits will scroll to accommodate their number.
 
-Current credits can be found in [Game Credits](https://github.com/BriarSMC/Shoot-My-Challengers/wiki/Game-Credits)
+Current credits can be found in [Game Credits](https://github.com/CoghillClanCoding/Shoot-My-Challengers/wiki/Game-Credits)
 
 #### Levels
 
@@ -650,7 +650,7 @@ so that the player must defeat the Vampire to get to the boss.
 The Back room has the Skull of Death and 1 Large Chest. The Skull of Death is at the back of the room and Large Chest
 is near the front of the room so that the player can retreat and open the Large Chest if needed.
 
-![](https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/Level-1MockUp.png)
+![](https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/Level-1MockUp.png)
 
 ### Levels 2 & 3
 
@@ -683,7 +683,7 @@ These levels are similar in make up to Level 1. Their layout is different, but t
     + 2 Long Shield
 
 
-![](https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/Level-4MockUp.png)
+![](https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/Level-4MockUp.png)
 
 
 ### Level 5
@@ -715,7 +715,7 @@ These levels are similar in make up to Level 1. Their layout is different, but t
     + 3 Large Life Potions
     + 2 Long Shield
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/Level-5MockUp.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/Level-5MockUp.png]]
 
 <!--
 This section focuses on the levels of the game; each level would include a synopsis, introductory material, 
@@ -744,7 +744,7 @@ __Sound Effects__ - Button Clicks: *Retro Explosion UI 01.mp3*
 
 The player can select whether to play the game, exit the game or view the game credits.
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/StartScreenMockup.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/StartScreenMockup.png]]
 
 #### Game Over
 
@@ -755,16 +755,16 @@ __Sound Effect__ - Played only once. No looping.
 SMC will display one of two screens depending on whether the player won or lost the game. The only option
 on either of these screens is to continue (display the Start Screen).
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/GameEndScreenWinMockUp.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/GameEndScreenWinMockUp.png]]
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/GameEndScreenLoseMockUp.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/GameEndScreenLoseMockUp.png]]
 
 #### Game Credits
 
 When the player clicks on Game Credits from the Start Screen SMC will display this screen. The only option
 on either of these screens is to continue (display the Start Screen).
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/GameCreditsMockUp.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/GameCreditsMockUp.png]]
 
 ### Levels
 
@@ -936,37 +936,37 @@ This part explains the overall network/internet requirements, especially if the 
 *__Idle__*
 No animation. 
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/hero.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/hero.png]]
 
 *__Walking__*
 
 South 
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/hero_walk_south.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/hero_walk_south.gif]]
 
 West
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/hero_walk_west.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/hero_walk_west.gif]]
 
 North
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/hero_walk_north.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/hero_walk_north.gif]]
 
 East
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/hero_walk_east.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/hero_walk_east.gif]]
 
 
 *__Combat__*
 Primary Weapon
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/hero_p_weapon.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/hero_p_weapon.png]]
 
 Secondary Weapon 
 
 *__Animation__* - SMC will animate a lit fuse on the bomb. 
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/bomb.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/bomb.png]]
 
 
 #### Vampire
@@ -984,19 +984,19 @@ None.
 
 *__Idle__*
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_idle.png]]
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_idle.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_idle.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_idle.gif]]
 
 *__Walking__*
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_walk.png]]
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_walk.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_walk.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_walk.gif]]
 
 *__Combat__*
 
 Primary Weapon
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/knife.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/knife.png]]
 
 Secondary Weapon
 
@@ -1006,94 +1006,94 @@ None.
 
 *__Idle__*
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_gr_idle.png]]
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_gr_idle.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_gr_idle.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_gr_idle.gif]]
 
 *__Walking__*
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_gr_walk.png]]
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_gr_walk.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_gr_walk.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_gr_walk.gif]]
 
 *__Combat__*
 
 Primary
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/fireball1.gif]]
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/explosion1.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/fireball1.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/explosion1.gif]]
 
 Secondary
 
 SMC will animate this weapon's actions
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/scythe.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/scythe.png]]
 
 #### Skull of Death
 
 __Idle__*
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/skull_idle.png]]
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/skull_idle.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skull_idle.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skull_idle.gif]]
 
 *__Walking__*
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/skull_walk.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skull_walk.png]]
 
 
 #### Large Chest/Medium Chest
 
 *__Idle__*
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/chest_1-closed.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/chest_1-closed.png]]
 
 *__Animation__*
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/chest_1x5.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/chest_1x5.gif]]
 
 #### Small Chest
 
 *__Idle__*
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/chest_2-closed.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/chest_2-closed.png]]
 
 *__Animation__*
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/chest_2.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/chest_2.gif]]
 
 #### Increase Maximum Health
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/maximum_life_potion.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/maximum_life_potion.png]]
 
 #### Gem
 SMC sets the gem image randomly when it is instantiated.
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/gem4.png]]
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/gem6.png]]
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/gem12.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/gem4.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/gem6.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/gem12.png]]
 
 #### Coin
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/coin.gif]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/coin.gif]]
 
 #### Extra life Points
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/health_extra_life_points_potion.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/health_extra_life_points_potion.png]]
 
 #### Primary Weapon Refill
 *__Animation__* - SMC will cause the gem in the image to rotate.
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/health_extra_life_points_potion.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/health_extra_life_points_potion.png]]
 
 #### Secondary Weapons Refill
 *__Animation__* - SMC will use an AnimationPlayer to make this graphic bob up and down
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/bomb.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/bomb.png]]
 
 ### Short Shield Refill
 *__#Animation__* - SMC will use an AnimationPlayer to make this graphic bob up and down
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/short_shield.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/short_shield.png]]
 
 #### Long Shield Refill
 *__Animation__* - SMC will use an AnimationPlayer to make this graphic bob up and down
 
-[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/long_shield.png]]
+[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/long_shield.png]]
 
 ### Music
 
