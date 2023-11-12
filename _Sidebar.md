@@ -1,7 +1,0 @@
-* ## [Home](Home)
-* ## [Game Design Document](Game-Design-Document)
-  - ###  [Game Overview](GDD-Game-Overview)
-  - ###  [Game Play and Mechanics](GDD-Game-Play-And-Mechanics)
-* ## [To-Do List](To%E2%80%90Do-List)
-* ## [Project Notes](Project-Notes)
-* ## [Game Credits](Game-Credits)
