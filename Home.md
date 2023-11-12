@@ -7,13 +7,13 @@ This wiki contains documentation on the design, development, testing, deployment
 # Document Sections
 
 * ## [Game Design Document](https://github.com/BriarSMC/Shoot-My-Challengers/wiki/Game-Design-Document)
-* ## [Project Plan (TBD)](https://github.com/BriarSMC/Shoot-My-Challengers/wiki/Project-Plan)
+* ## Project Plan
 * ## Game Architecture Document (TBD)
 * ## Standards and Conventions (TBD) 
 * ## Game Implementation Document (TBD)
 * ## Game Development Notes (TBD)
 * ## [Project Notes](https://github.com/BriarSMC/Shoot-My-Challengers/wiki/Project-Notes)
-* ## [Release Notes](https://github.com/BriarSMC/Shoot-My-Challengers/wiki/Release-Notes)
+* ## Release Notes
 * ## Game Implementation Document (TBD)
 * ## System Test Plan (TBD)
 * ## Alpha Test Plan (TBD)
