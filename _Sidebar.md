@@ -1,2 +1,2 @@
-## [Home](https://github.com/CoghillClanCoding/wiki/Home)
-## [Game Design Document](https://github.com/CoghillClanCoding/wiki/Game-Design-Document)
+## [Home](https://github.com/CoghillClanCoding/Shoot-My-Challengers/wiki/Home)
+## [Game Design Document](https://github.com/CoghillClanCoding/Shoot-My-Challengers/wiki/Game-Design-Document)
