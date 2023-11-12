@@ -14,7 +14,7 @@
     + [x] Long Shield
   - [x] Vampire Weapons
   - [x] Skeleton Warrior Weapons
-  - [ ] Skeleton Grim Reaper Weapons
+  - [x] Skeleton Grim Reaper Weapons
   - [ ] Skull of Death Weapons
 * [ ] Flesh out Descriptions for
   - [ ] Increase Maximum Health
