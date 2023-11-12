@@ -1023,6 +1023,10 @@ Primary
 
 Secondary
 
+SMC will animate this weapon's actions
+
+[[https://github.com/BriarSMC/Shoot-My-Challengers/blob/wiki/documentation/images/scythe.gif]]
+
 #### Skull of Death
 
 __Idle__*
