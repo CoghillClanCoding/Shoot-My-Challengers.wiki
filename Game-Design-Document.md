@@ -792,11 +792,10 @@ Furthermore, you should also explain how the training level or tutorial will wor
 
 __Fonts__ - The only font used on these screens is Tahoma or equivalent.
 
-__Music__ - Background music: *Eyes of Glory.mp3*. This will play whenever a Game Control UI screen is displayed. No disruption 
-of the music's continuity will occur as the player navigates between these screens. The exception is when a boss combat begins.
-When the battle begins, then SMC will play the boss combat music as the background music until the end of the combat.
+__Music__ - Background music: This will play whenever a Game Control UI screen is displayed. No disruption 
+of the music's continuity will occur as the player navigates between these screens.
 
-__Sound Effects__ - Button Clicks: *Retro Explosion UI 01.mp3*
+__Sound Effects__ - Button Clicks: 
 
 #### Start Screen
 
@@ -807,8 +806,8 @@ The player can select whether to play the game, exit the game or view the game c
 #### Game Over
 
 __Sound Effect__ - Played only once. No looping.
-  * Win: *1940_s_Slow_Dance_Sting.mp3*
-  * Lose: *Retro Explosion Long 02.mp3*
+  * Win
+  * Lose
 
 SMC will display one of two screens depending on whether the player won or lost the game. The only option
 on either of these screens is to continue (display the Start Screen).
@@ -826,10 +825,11 @@ on either of these screens is to continue (display the Start Screen).
 
 ### Levels
 
-__Music__ - *Heads Up - The 126ers.mp3*. Each level will play this music, on loop, from tree insertion to tree removal. It may be
-paused or volume adjusted by other scenes.
+__Music__ - Each level will play this music, on loop, from tree insertion to tree removal. It may be
+paused or volume adjusted by objects in the scenes. The background music is replaced when the player
+engages the boss in combat.
 
-__Sound Effects__ - *Retro Jump StereoUP Simple 01.mp3*. SMC will play this effect when the Hero teleports to enter and exit each level.
+__Sound Effects__ - SMC will play this effect when the Hero teleports to enter and exit each level.
 
 ### Hero
 
@@ -837,20 +837,21 @@ __Music__ - No music for this character.
 
 __Sound Effects__ 
 
-  * Crossbow (Primary Weapon) - *Retro Weapon Arrow 02.mp3*. Plays when the player triggers the input for this weapon. 
+  * Crossbow (Primary Weapon) - Plays when the player triggers the input for this weapon. 
   * Bomb (Secondary Weapon) - 
-    - *REtro Impact Metal 05.mp3*. Plays when the player triggers the input for this weapon.
-    - *Retro Weapon Bomb 06.mp3*. Plays when the bomb explodes.
-  * Death - *572335_jarl_fenrir_dies-irae.mp3*. Plays when Hero dies.
+    - Impact sound: Plays when the player triggers the input for this weapon.
+    - Explosion sound: Plays when the bomb explodes.
+  * Death - Plays when Hero dies.
 
 ### Vampire
 
-__Music__ - *Retro Instrument - choir bass - C11.mp3*. Plays when the Hero enters the vampire's notice range. No loop.
+__Music__ - Plays when the Hero enters the vampire's notice range. SMC lowers the volume
+of the Level background music while this is playing.
 
 __Sound Effects__ 
 
-  * *268501_bernuy_vampire-bites.mp3*. Plays when the vampire bites the Hero.
-  * *703317_beetlemuse_zamn-scream.mp3*. Plays when Vampire dies.
+  * Vampire bites the Hero.
+  * Vampire dies.
 
 ### Skeleton Warrior
 
@@ -858,22 +859,22 @@ __Music__ - No music for this character.
 
 __Sound Effects__ 
 
-  * *188034_antumdeluge__bones-2.mp3*. Played when the character is walking.
-  * *704635__zulfish_monster-dying.mp3*. Played when the character dies.
-  * *703708__strangehorizon_thowing_arm_3.mp3*. Played when character throws primary weapon.
+  * Character is walking.
+  * Character dies.
+  * Character throws primary weapon.
 
 ### Skeleton Grim Reaper###
 
-__Music__ - *516439__wolfdoctor__ominous-whistling.mp3*. Played when the Hero enters characters 
+__Music__ - Played when the Hero enters characters 
 navigation region. It must tell the background music to lower its volume so that this music is
 more dominant. When this character dies, or the Hero leaves the navigation region, then this music 
 stops and we must tell the background music to resume normal volume.
 
 __Sound Effects__ 
 
-  * *539927__za-games__fire-burst-slash.mp3*. Played when character uses primary weapon.
-  * *706678__sadiquecat__whoosh-bamboo-3.mp3*. Played when character uses secondary weapon.
-  * *660111__matrixxx__purge-remastered.mp3*. Played when character dies.
+  * Character uses primary weapon.
+  * Character uses secondary weapon.
+  * Character dies.
 
 ### Skull of Death
 
@@ -881,27 +882,19 @@ __Music__
 
 When the Hero first engages (enters the boss' notice area) the boss, then we tell the background music to
 pause and start playing the boss battle music. Even if the Hero leaves the notice area, then the music 
-continues playing. It stops only when either the boss dies or the hero dies.
+continues playing. It stops only when either the boss dies or the hero dies. Each level has its own 
+boss music.
 
-* *507307__matrixxx__the-battle-between-scorpio-and-orion.mp3*. Played for Level 1 boss.
-* *510953__theojt_cinematic-battle-song.mp3*. Played for Level 2 boss.
-* *676998__snowfightsstudios__fight-music-synth-tense-loop.mp3*. Played for Level 3 boss.
-* *352171__sirkoto51__boss-battle-loop-1.mp3*. Played for Level 4 boss.
-* *591500__klavo1985__saying-good-bye-before-battle-music-for-war-game-in-vr.mp3*. Played for Level 5 boss.
 
 __Sound Effects__ 
 
-  * *523205__matrixxx__retro-laser-gun-shot.mp3*. Played when character uses primary weapon.
-  * *5555519__eminyildirim__mage-fireball-skill.mp3*. Played when character uses secondary weapon.
-  * *522572__matrixxx__retro-bomb-explosion.mp3*. Played when Level 1 character dies.
-  * *414209__jacksonacademyashmore__death.mp3*. Played when Level 2 character dies.
-  * *483693__camauflaged_noob__weird_death.mp3*. Played when Level 3 character dies.
-  * *415079__hariietniamh__video-game-death-sound-effect.mp3*. Played when Level 4 character dies.
-  * *257796__xtrgamr__flatline.mp3*. Played when Level 5 character dies.
+  * Character uses primary weapon.
+  * Character uses secondary weapon.
+  * Skull of Death dies. Each level has its own sound effect for this.
 
 ### Chests
 
-__Sound Effects__ - *270316__littlerobotsoundfactory__open_00.mp3*. Plays when a chest opens.
+__Sound Effects__ - Plays when a chest opens.
 
 __Animation__ - A animation of the chest opening. Once opened it stays static on the last image of the animation.
 
@@ -911,19 +904,19 @@ __Animation__ - A animation of the chest opening. Once opened it stays static on
 
 __Sound Effects__
 
-* *444918__matrixxx__ping.mp3*. Played when Hero picks up a coin.
-* *481151__matrixxx__cow-bells-01.mp3*. Played when the Hero picks up a gem.
-* *523651__matrixxx__powerup-05.mp3*. Played when the Hero picks up a Life Potion.
-* *523649__matrixxx_powerup-07.mp3*. Played when the Hero picks up a Maximum Life Potion.
+* Hero picks up a coin.
+* Hero picks up a gem.
+* Hero picks up a Life Potion.
+* Hero picks up a Maximum Life Potion.
 
 ### Power-ups
 
 __Sound Effects__
 
-* *396331__nioczkus__1911-reload.mp3*. Played when the Hero picks up a Primary Weapon reload.
-* *500294__bratish__shotgun-reload.mp3*. Played when the Hero picks up a Secondary Weapon reload.
-* *523753__matrixxx__new-skill-01.mp3*. Played when the Hero picks up a Short Shield.
-* *523745__matrixxx__armor-02.mp3*. Played when the Hero picks up a Long Shield.
+* Primary Weapon reload.
+* Secondary Weapon reload.
+* Short Shield.
+* Long Shield.
 
 
 <!--
@@ -1160,7 +1153,67 @@ SMC sets the gem image randomly when it is instantiated.
 
 ### Music
 
+* UI
+  - Background Music: *Eyes of Glory.mp3*.
+  - Sound Effects: 
+    + Button Click: *Retro Explosion UI 01.mp3*
+* Levels
+  -  *Heads Up - The 126ers.mp3*
+  - Bosses
+    + Level 1: *507307__matrixxx__the-battle-between-scorpio-and-orion.mp3*
+    + Level 2: *510953__theojt_cinematic-battle-song.mp3*
+    + Level 3: *676998__snowfightsstudios__fight-music-synth-tense-loop.mp3*
+    + Level 4: *352171__sirkoto51__boss-battle-loop-1.mp3*
+    + Level 5: *591500__klavo1985__saying-good-bye-before-battle-music-for-war-game-in-vr.mp3*
+* Challengers
+  - Vampire: *Retro Instrument - choir bass - C11.mp3*
+  - Skeleton Grim Reaper: *516439__wolfdoctor__ominous-whistling.mp3
+
 ### Sound Effects
+
+* Game Over
+  - Player Wins: *1940_s_Slow_Dance_Sting.mp3*
+  - Player Loses: *Retro Explosion Long 02.mp3*
+* Level
+  - Teleport: *Retro Jump StereoUP Simple 01.mp3*
+* Hero
+  - Primary weapon: *Retro Weapon Arrow 02.mp3*
+  - Secondary weapon: 
+    + Impact: *REtro Impact Metal 05.mp3*
+    + Explosion: *Retro Weapon Bomb 06.mp3*
+  - Death: *572335_jarl_fenrir_dies-irae.mp3*
+* Vampire
+  - Primary weapon: *268501_bernuy_vampire-bites.mp3*
+  - Death: *703317_beetlemuse_zamn-scream.mp3*
+* Skeleton Warrior
+  - Walking: *188034_antumdeluge__bones-2.mp3*
+  - Primary weapon: *703708__strangehorizon_thowing_arm_3.mp3*
+  - Death: *704635__zulfish_monster-dying.mp3*
+* Skeleton Grim Reaper
+  - Primary weapon: *539927__za-games__fire-burst-slash.mp3*
+  - Secondary weapon: *706678__sadiquecat__whoosh-bamboo-3.mp3*
+  - Death: *660111__matrixxx__purge-remastered.mp3*
+* Skull of Death
+  - Primary weapon: *523205__matrixxx__retro-laser-gun-shot.mp3*
+  - Secondary weapon: *5555519__eminyildirim__mage-fireball-skill.mp3*
+  - Death
+    + Level 1: *522572__matrixxx__retro-bomb-explosion.mp3*
+    + Level 2: *414209__jacksonacademyashmore__death.mp3*
+    + Level 3: *483693__camauflaged_noob__weird_death.mp3*
+    + Level 4: *415079__hariietniamh__video-game-death-sound-effect.mp3*
+    + Level 5: *257796__xtrgamr__flatline.mp3*
+* Containers: *270316__littlerobotsoundfactory__open_00.mp3*
+* Items
+  - Coin: *444918__matrixxx__ping.mp3*
+  - Gem: *481151__matrixxx__cow-bells-01.mp3*
+  - Life Potion: *523651__matrixxx__powerup-05.mp3*
+  - Maximum Life Potion: *523649__matrixxx_powerup-07.mp3*
+* Power-ups
+  - Primary weapon refill: *396331__nioczkus__1911-reload.mp3*
+  - Secondary weapon refill: *500294__bratish__shotgun-reload.mp3*
+  - Short shield: *523753__matrixxx__new-skill-01.mp3*
+  - Long shield: *523745__matrixxx__armor-02.mp3*
+
 
 <!-- 
 The last section of your game design document detail the game art and models being used. This includes 
