@@ -400,9 +400,11 @@ The following are the key things to mention in the game mechanics section.
 #### Physics
 
 Levels differ in size and area. Each level will have a boundary wall to prevent the player from
-moving the Hero out of the level's area, and to prevent NPCs from leaving the level's area. 
+moving the Hero out of the level's area, and to prevent game controlled characters and objects
+ from leaving the level's area. 
 
-Since this is a top down game, gravity is not used, nor can the Hero or any NPC jump.
+Since this is a top down game, gravity is not used, nor can the Hero or any computer controlled character jump.
+Nor do projectiles fall to the floor.
 
 The Hero moves about the area in response to the player's inputs on the controls. Hero's speed
 is constant. No power-ups exist to boost or retard speed. 
@@ -496,7 +498,8 @@ __Game Controller__
 ##### Viewport
 
 The levels are larger than the viewport for the game. The Hero is always at the center of the viewport. As the player
-moves the Hero the level scrolls to keep the Hero in the center of viewport.
+moves the Hero the level scrolls to keep the Hero in the center of viewport. (I. E. The camera is always above the
+Hero.)
 
 
 <!-- 
@@ -635,6 +638,8 @@ loading screens, main menus, and more will work.
 
 ### Other Gameplay Aspects
 
+* SMC has no pause capability
+  
 <!-- 
 While the gameplay and mechanics are important to explain, it’s also essential to explain some additional 
 aspects of the game, including the following.
@@ -686,10 +691,10 @@ power-up, and Challengers:
   - Coins,
   - Power-ups,
     + Healing potions,
-    + Gold key (primary weapon ammo),
-    + Silver key (secondary weapon ammo), and
-    + 5 second Shield,
-    + 10 second Shield,
+    + Primary weapon ammo refill,
+    + Secondary weapon ammo refill, and
+    + 5 second Short Shield,
+    + 10 second Long Shield,
 * Decorations,
 * Power-ups will also be spawned randomly on each level.
 
@@ -769,29 +774,6 @@ characteristics, animations, abilities, and their relation to other characters. 
 character should be done first, followed by the characters directly related to the main character.
 -->
 
-## Levels
-
-### Level 1
-
-
-
-### Levels 2 & 3
-
-These levels are similar in make up to Level 1. Their layout is different, but the Challengers and the Containers are the same.
-
-
-### Level 4 
-
-
-
-
-
-
-### Level 5
-
-
-
-
 <!--
 This section focuses on the levels of the game; each level would include a synopsis, introductory material, 
 objectives, and details of the level. If it’s a linear game, you would have to physically describe the map 
@@ -811,7 +793,8 @@ Furthermore, you should also explain how the training level or tutorial will wor
 __Fonts__ - The only font used on these screens is Tahoma or equivalent.
 
 __Music__ - Background music: *Eyes of Glory.mp3*. This will play whenever a Game Control UI screen is displayed. No disruption 
-of the music's continuity will occur as the player navigates between these screens.
+of the music's continuity will occur as the player navigates between these screens. The exception is when a boss combat begins.
+When the battle begins, then SMC will play the boss combat music as the background music until the end of the combat.
 
 __Sound Effects__ - Button Clicks: *Retro Explosion UI 01.mp3*
 
@@ -983,6 +966,8 @@ The following are some of the technical aspects you should focus on explaining.
 
 ### Target Hardware
 
+SMC is played on Windows 10/11 PCs only.
+
 <!-- 
 This part focuses on the overall game requirements. You have to explain what kind of hardware the game 
 is targeted towards. It’s best to list down the minimal requirements and the recommended requirements. 
@@ -991,6 +976,8 @@ The requirements should include the estimated game size and compatibility inform
 
 ### Game Engine
 
+Godot 4.
+
 <!-- 
 If the game is based on a new game engine, you have to explain how the game engine was developed and 
 what hardware and software were used.
@@ -998,6 +985,7 @@ what hardware and software were used.
 
 ### Network Requirements
 
+None.
 <!-- 
 This part explains the overall network/internet requirements, especially if the game has a multiplayer component.
 -->
