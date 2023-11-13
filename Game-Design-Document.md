@@ -1103,6 +1103,7 @@ Laser
 
 Fire Blast
 
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/fireblast.png)
 ![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/fireblast.gif)
 
 #### Large Chest/Medium Chest
