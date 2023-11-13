@@ -1171,7 +1171,7 @@ SMC sets the gem image randomly when it is instantiated.
 * Levels
   -  *Heads Up - The 126ers.mp3*
   - Bosses
-    + Level 1: *[507307__matrixxx__the-battle-between-scorpio-and-orion.mp3](Audio/Music/507307__matrixxx__the-battle-between-scorpio-and-orion.mp3)*
+    + Level 1: *507307__matrixxx__the-battle-between-scorpio-and-orion.mp3*
     + Level 2: *510953__theojt_cinematic-battle-song.mp3*
     + Level 3: *676998__snowfightsstudios__fight-music-synth-tense-loop.mp3*
     + Level 4: *352171__sirkoto51__boss-battle-loop-1.mp3*
