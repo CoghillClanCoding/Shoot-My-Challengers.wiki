@@ -276,7 +276,7 @@ __Level 1__
 
 *Layout*
 
-![](https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/Level-1MockUp.png)
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/Level-1MockUp.png)
 
 The Front Room has 2 Skeleton Warriors, 
 1 Vampire, 1 Small Chest, 1 Medium Chest, and 1 Large Chest. The Vampire blocks the doorway between both rooms
@@ -324,7 +324,7 @@ __Level 4__
 
 *Layout*
 
-![](https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/Level-4MockUp.png)
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/Level-4MockUp.png)
 
 __Level 5__
 
@@ -359,7 +359,7 @@ __Level 5__
 
 *Layout*
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/Level-5MockUp.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/Level-5MockUp.png)
 
 <!-- 
 The gameplay and mechanics are some of the most crucial parts of the game design document. This is where 
@@ -801,7 +801,7 @@ __Sound Effects__ - Button Clicks:
 
 The player can select whether to play the game, exit the game or view the game credits.
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/StartScreenMockup.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/StartScreenMockup.png)
 
 #### Game Over
 
@@ -812,16 +812,16 @@ __Sound Effect__ - Played only once. No looping.
 SMC will display one of two screens depending on whether the player won or lost the game. The only option
 on either of these screens is to continue (display the Start Screen).
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/GameEndScreenWinMockUp.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/GameEndScreenWinMockUp.png)
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/GameEndScreenLoseMockUp.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/GameEndScreenLoseMockUp.png)
 
 #### Game Credits
 
 When the player clicks on Game Credits from the Start Screen SMC will display this screen. The only option
 on either of these screens is to continue (display the Start Screen).
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/GameCreditsMockUp.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/GameCreditsMockUp.png)
 
 ### Levels
 
@@ -829,7 +829,7 @@ __Music__ - Each level will play this music, on loop, from tree insertion to tre
 paused or volume adjusted by objects in the scenes. The background music is replaced when the player
 engages the boss in combat.
 
-__Sound Effects__ - SMC will play this effect when the Hero teleports to enter and exit each level.
+__Sound Effects__ - SMC will play this effect when the Hero does a teleport to enter and exit each level.
 
 ### Hero
 
@@ -936,6 +936,7 @@ there is a help system, you’ll have to explain how it will assist the player.
 
 ## AI
 
+There isn't much in the way of AI for this game. 
 <!--
 The AI of the game is how the NPCs react and act in different cases. You have to explain how the opponent 
 and enemy AI reacts in different cases to provide a more realistic approach.
@@ -992,37 +993,37 @@ This part explains the overall network/internet requirements, especially if the 
 *__Idle__*
 No animation. 
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/hero.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/hero.png)
 
 *__Walking__*
 
 South 
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/hero_walk_south.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/hero_walk_south.gif)
 
 West
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/hero_walk_west.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/hero_walk_west.gif)
 
 North
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/hero_walk_north.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/hero_walk_north.gif)
 
 East
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/hero_walk_east.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/hero_walk_east.gif)
 
 
 *__Combat__*
 Primary Weapon
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/hero_p_weapon.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/hero_p_weapon.png)
 
 Secondary Weapon 
 
 *__Animation__* - SMC will animate a lit fuse on the bomb. 
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/bomb.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/bomb.png)
 
 
 #### Vampire
@@ -1040,19 +1041,19 @@ None.
 
 *__Idle__*
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_idle.png]]
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_idle.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/skeleton_idle.png)
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/skeleton_idle.gif)
 
 *__Walking__*
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_walk.png]]
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_walk.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/skeleton_walk.png)
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/skeleton_walk.gif)
 
 *__Combat__*
 
 Primary Weapon
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/knife.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/knife.png)
 
 Secondary Weapon
 
@@ -1062,94 +1063,103 @@ None.
 
 *__Idle__*
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_gr_idle.png]]
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_gr_idle.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/skeleton_gr_idle.png)
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/skeleton_gr_idle.gif)
 
 *__Walking__*
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_gr_walk.png]]
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skeleton_gr_walk.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/skeleton_gr_walk.png)
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/skeleton_gr_walk.gif)
 
 *__Combat__*
 
 Primary
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/fireball1.gif]]
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/explosion1.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/fireball1.gif)
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/explosion1.gif)
 
 Secondary
 
 SMC will animate this weapon's actions
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/scythe.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/scythe.gif)
 
 #### Skull of Death
 
 __Idle__*
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skull_idle.png]]
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skull_idle.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/skull_idle.png)
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/skull_idle.gif)
 
 *__Walking__*
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/skull_walk.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/skull_walk.png)
 
+*__Combat__*
+
+Laser
+
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/laser.png)
+
+Fire Blast
+
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/fireblast.gif)
 
 #### Large Chest/Medium Chest
 
 *__Idle__*
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/chest_1-closed.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/chest_1-closed.png)
 
 *__Animation__*
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/chest_1x5.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/chest_1x5.gif)
 
 #### Small Chest
 
 *__Idle__*
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/chest_2-closed.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/chest_2-closed.png)
 
 *__Animation__*
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/chest_2.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/chest_2.gif)
 
 #### Increase Maximum Health
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/maximum_life_potion.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/maximum_life_potion.png)
 
 #### Gem
 SMC sets the gem image randomly when it is instantiated.
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/gem4.png]]
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/gem6.png]]
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/gem12.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/gem4.png)
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/gem6.png)
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/gem12.png)
 
 #### Coin
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/coin.gif]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/coin.gif)
 
 #### Extra life Points
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/health_extra_life_points_potion.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/health_extra_life_points_potion.png)
 
 #### Primary Weapon Refill
 *__Animation__* - SMC will cause the gem in the image to rotate.
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/health_extra_life_points_potion.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/health_extra_life_points_potion.png)
 
 #### Secondary Weapons Refill
 *__Animation__* - SMC will use an AnimationPlayer to make this graphic bob up and down
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/bomb.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/bomb.png)
 
 ### Short Shield Refill
 *__#Animation__* - SMC will use an AnimationPlayer to make this graphic bob up and down
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/short_shield.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/short_shield.png)
 
 #### Long Shield Refill
 *__Animation__* - SMC will use an AnimationPlayer to make this graphic bob up and down
 
-[[https://github.com/CoghillClanCoding/Shoot-My-Challengers/blob/wiki/documentation/images/long_shield.png]]
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/long_shield.png)
 
 ### Music
 
