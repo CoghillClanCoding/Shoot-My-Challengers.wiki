@@ -50,6 +50,7 @@
 - [Chrisblue](https://opengameart.org/users/chrisblue)
 - [cemkalyoncu](https://opengameart.org/users/cemkalyoncu)
 - [rawdanitsu](https://opengameart.org/users/rawdanitsu)
+- [Nekith](https://opengameart.org/users/nekith)
 
 ### Other Resources
 - [DevTeam.Space](https://devteam.space)
