@@ -988,6 +988,12 @@ This part explains the overall network/internet requirements, especially if the 
 
 ### Graphics
 
+*__Tileset__*
+
+This is the tileset we are using to build our levels.
+
+![](https://coghillclan.net/ImageLibrary/ShootMyChallenger/images/Dungeon_Tileset_v2.png)
+
 #### Hero
 
 *__Idle__*
