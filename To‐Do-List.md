@@ -1,5 +1,5 @@
 # GDD Actions
-* [ ] Add to GDD Graphics Section
+* [x] Add to GDD Graphics Section
   - [x] Increase Maximum Health
   - [x] Gems
   - [x] Extra Life Points
@@ -17,7 +17,7 @@
   - [x] Skeleton Warrior Weapons
   - [x] Skeleton Grim Reaper Weapons
   - [x] Skull of Death Weapons
-  - [ ] Build levels from sprite sheet
+  - [x] Put level sprite sheet in Graphic section
 * [x] Flesh out Descriptions for
   - [x] Increase Maximum Health
   - [x] Gems
