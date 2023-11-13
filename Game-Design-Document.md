@@ -518,7 +518,8 @@ damage on a combatant, then that combatant cannot be damaged again until the dam
 
 ##### Hero
 
-*Movement* - Controlled by player.
+*Movement* - Controlled by player. SMC has four (4) sprite images for the Hero; North, East, South and West. SMC determines
+the general direction of the Hero's movement and displays the appropriate image.
 
 *Damage Immunity Period* - The Hero has a preset damage immunity period.
 
