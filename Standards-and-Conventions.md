@@ -16,6 +16,7 @@ This describes the standards and conventions used by SMC.
 Class, function and variable names should avoid using underscore (\_) and hyphen(\-). Other names can include these.
 
 Exceptions:
+
 * File Names: Files imported from outside sources. (E. G. Graphics)
 
 # Templates
