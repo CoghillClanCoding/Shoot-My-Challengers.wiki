@@ -4,13 +4,24 @@ This describes the standards and conventions used by SMC.
 
 ## Name Case
 
-* __File Names__: snake case
-* __Class Names__: Pascal case
-* __Function Names__: Camel case
-* __Variable Names__: Camel case
-* __Constants__: CAPITALS
+* _File Names_: snake case
+* _Class Names_: Pascal case
+* _Function Names_: Camel case
+* _Variable Names_: Camel case
+* _Constants_: CAPITALS
+* _Directory Names_: 
+  - Containing Godot elements: Pascal case
+  - All others: snake case
 
-Names should avoid using underscore (\_) and hyphen(\-).
+Class, function and variable names should avoid using underscore (\_) and hyphen(\-). Other names can include these.
 
 Exceptions:
 * File Names: Files imported from outside sources. (E. G. Graphics)
+
+# Templates
+
+Template files are kept in Godot's `res://templates`.
+
+These include:
+* _class_header.gd_: Use to define a class
+* _method_header.gd_: Use to ddefine methods in a script
