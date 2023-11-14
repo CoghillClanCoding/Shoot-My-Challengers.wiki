@@ -27,7 +27,7 @@ can load the files.
 * ## Project Plan
 * ## Game Architecture Document (TBD)
 * ## Standards and Conventions (TBD) 
-* ## Game Implementation Document (TBD)
+* ## [Game Implementation Document](https://github.com/CoghillClanCoding/Shoot-My-Challengers/wiki/Game-Implementation-Document)
 * ## Game Development Notes (TBD)
 * ## [Project Notes](https://github.com/BriarSMC/Shoot-My-Challengers/wiki/Project-Notes)
 * ## Release Notes
