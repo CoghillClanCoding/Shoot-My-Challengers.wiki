@@ -12,6 +12,7 @@ This describes the standards and conventions used by SMC.
 * _Directory Names_: 
   - Containing Godot elements: Pascal case
   - All others: snake case
+* _Animation Track Names_: Pascal Case
 
 Class, function and variable names should avoid using underscore (\_) and hyphen(\-). Other names can include these.
 
