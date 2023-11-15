@@ -15,3 +15,15 @@ SMC operates with eight (8) collision layers:
 1. Zones and Areas - Unassigned at this time as we are not using these right now.
 1. Walls and Objects - This is assigned to all walls and objects that other scenes need to 'see'. Used mainly by the tile sets.
 
+# Groups
+
+We use groups to add metadata about certain scenes. We use this to make decisions on whether or not to execute certain code. Example: Run code for a signal only if it's the Hero:
+
+```if body.is_in_group("Hero"):```
+
+Current groups are:
+* Hero
+* Challenger
+* HeroWeapon
+* ChallengerWeapon
+
