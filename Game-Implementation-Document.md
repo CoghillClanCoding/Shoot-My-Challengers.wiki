@@ -27,3 +27,37 @@ Current groups are:
 * HeroWeapon
 * ChallengerWeapon
 
+# Directory Structure 
+* res://
+  - Audio
+    + Music
+    + SoundEffects
+  - documentation
+    + images
+  - Graphics
+    + Challengers
+      * SkeletonGrimReaper
+      * SkeletonWarrior
+      * SkullOfDeath
+    + Hero
+    + Items
+      * Gems
+    + Misc
+    + Powerups
+    + UIImages
+    + Weapons
+      * Explosion1
+      * Fireball1
+      * FireBlast
+  - Scenes
+    + Characters
+      * Challengers
+    + Items
+    + Levels
+    + Sandbox
+    + UI
+    + Weapons
+  - templates
+  - wiki
+
+    
