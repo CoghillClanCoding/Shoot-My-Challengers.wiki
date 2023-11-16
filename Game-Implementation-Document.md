@@ -119,7 +119,7 @@ SMC autoloads the MCP (Master Control Program) from file:
 MCP defines the function 
   > `MCP.changeGameState(newState: state, level: int = 0)`
 
-All the Levels and UI Screens call this function when a new Level or Screens should be loaded. For levels this would be
+All the Levels and UI Screens call this function when a new Level or Screen should be loaded. For levels this would be
 when the player wins or loses the level. For UI Screens, this would be when the player clicks on a control on the UI Screen
 that requires a new scene to be loaded.
 
