@@ -32,6 +32,7 @@ Current groups are:
   - Audio
     + Music
     + SoundEffects
+  - autoload
   - documentation
     + images
   - Graphics
