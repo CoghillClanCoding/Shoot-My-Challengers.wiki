@@ -143,3 +143,19 @@ Because we use FadeToBlack/FadeFromBlack animations on each scene to provide
 smooth transitions the scene's script does not call this function directly. Instead
 the FadeToBlack animation has a Method track that calls `goToNextScreen` at the end
 of the animation.
+
+## UI
+
+SMC has two (2) UI components: Game Control and Play Information.
+
+The player interacts with the Game Control UI to:
+* Start the game
+* Quit the game
+* See the credits
+* Continue the game from a win or loss during play
+
+### Game Control UI
+
+This is consists of buttons allowing the player to choose whether they want to play, quit, continue or see the credits.
+Each scene using a Game Control UI button defines a corresponding signal. When the button is clicked, then the function
+for that button emits the associated signal. The parent node connects to the signal and responds to it.
