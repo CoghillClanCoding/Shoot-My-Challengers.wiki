@@ -17,8 +17,22 @@
 ### Graphics
 - [Pixel Poem](https://itch.io/profile/pixel-poem)
 - [ClearCode](http://www.youtube.com/@ClearCode)
+- [sheep](https://opengameart.org/users/sheep)
+- [Winternaut](https://opengameart.org/users/winternaut)
+- [Cethiel](https://opengameart.org/users/cethiel)
+- [ScratchIO](https://opengameart.org/users/scratchio)
+- [Chrisblue](https://opengameart.org/users/chrisblue)
+- [cemkalyoncu](https://opengameart.org/users/cemkalyoncu)
+- [rawdanitsu](https://opengameart.org/users/rawdanitsu)
+- [Nekith](https://opengameart.org/users/nekith)
 
 ### Music
+- [MATRIXXX_](https://freesound.org/people/MATRIXXX_/)
+- [TheoJT](https://freesound.org/people/TheoJT/)
+- [SnowFightStudios](https://freesound.org/people/SnowFightStudios/)
+- [Sirkoto51](https://freesound.org/people/Sirkoto51/)
+- [klavo1985](https://freesound.org/people/klavo1985/)
+- [wolfdoctor](https://freesound.org/people/wolfdoctor/)
 
 ### Sound Effects
 - [Beetlemuse](https://freesound.org/people/Beetlemuse/)
@@ -27,7 +41,6 @@
 - [AntumDeluge](https://freesound.org/people/AntumDeluge/)
 - [Zulfish](https://freesound.org/people/Zulfish/)
 - [strangehorizon](https://freesound.org/people/strangehorizon/)
-- [wolfdoctor](https://freesound.org/people/wolfdoctor/)
 - [Za-Games](https://freesound.org/people/Za-Games/)
 - [EminYILDIRIM](https://freesound.org/people/EminYILDIRIM/)
 - [Sadiquecat](https://freesound.org/people/Sadiquecat/)
@@ -39,18 +52,6 @@
 - [LittleRobotSoundFactory](https://freesound.org/people/LittleRobotSoundFactory/)
 - [nioczkus](https://freesound.org/people/nioczkus/)
 - [Bratish](https://freesound.org/people/Bratish/)
-- [TheoJT](https://freesound.org/people/TheoJT/)
-- [SnowFightStudios](https://freesound.org/people/SnowFightStudios/)
-- [klavo1985](https://freesound.org/people/klavo1985/)
-- [Sirkoto51](https://freesound.org/people/Sirkoto51/)
-- [sheep](https://opengameart.org/users/sheep)
-- [Winternaut](https://opengameart.org/users/winternaut)
-- [Cethiel](https://opengameart.org/users/cethiel)
-- [ScratchIO](https://opengameart.org/users/scratchio)
-- [Chrisblue](https://opengameart.org/users/chrisblue)
-- [cemkalyoncu](https://opengameart.org/users/cemkalyoncu)
-- [rawdanitsu](https://opengameart.org/users/rawdanitsu)
-- [Nekith](https://opengameart.org/users/nekith)
 
 ### Other Resources
 - [DevTeam.Space](https://devteam.space)
